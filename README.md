@@ -118,10 +118,7 @@ _
     * ✅ Analytics  
     * ✅ Econometria  
     * ✅ Machine Learning  
-    * ✅ Arquitetura de Dados  
-    * ✅ Engenharia de Software  
     * ✅ Macroeconomia Aplicada  
-    * ✅ Data Visualization
 
 🔗 Projeto: https://github.com/IncomeView/inflation_bcb
 
