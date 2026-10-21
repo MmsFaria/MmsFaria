@@ -1,216 +1,188 @@
+# 👋 Moacir M. Faria
+
+### Mathematics • Finance • Data • Econometrics • Decision Intelligence
+
 <br>
 
-## 👨‍💼 Moacir M. Faria  
-> #### Matemático | Engenharia de Dados | Machine Learning | Analytics & BI
+Sou profissional orientado por análise quantitativa, dados e tomada de decisão.
+
+Minha trajetória foi construída na interseção entre operações, finanças, controladoria, FP&A, analytics e engenharia de dados, sempre com o mesmo objetivo: transformar informação complexa em decisões mais inteligentes.
+
+Ao longo da carreira aprendi que resultados sustentáveis não dependem apenas do cargo ocupado, mas da capacidade de contribuir para a operação, compreender o negócio e construir soluções que gerem impacto real.
+
+- Hoje direciono meu desenvolvimento para a convergência entre:
+
+    - Engenharia de Dados
+    - Analytics
+    - Economia Aplicada
+    - Econometria
+    - Machine Learning
+    - Inteligência Financeira
+
+- 🔗 **Contato**
+
+    - LinkedIn: https://www.linkedin.com/in/moacirfaria/
+    - Projetos: https://github.com/IncomeView
+
 
 <br>
 
-#### 🌱 **Filosofia Profissional**
 
-Acredito que **`matemática, engenharia e pensamento crítico`** formam a base para transformar complexidade em soluções confiáveis e de alto impacto.  
-Minha atuação combina rigor analítico, visão executiva e engenharia aplicada, sempre orientada a clareza, governança e confiabilidade.
+## 🕰️ Minha Jornada
 
-#### 🔗 Conecte-se Comigo
+Minha carreira foi construída por camadas.
 
-- **LinkedIn:** www.linkedin.com/in/moacirfaria
-- **Repositório:** https://github.com/IncomeView
-  - Projetos de engenharia de dados, automações, pipelines, integrações e estudos técnicos.  
-- 🎓 **Learning Journey:** https://github.com/MmsFaria/LearningJourney  
-  - Documentação completa da minha formação contínua.
+**Fundação Quantitativa**
+- Matemática
+- Estatística
+- Modelagem Analítica
 
-<br><br>
+**Operações e Finanças**
+- Processos
+- Indicadores
+- Performance
+- Planejamento Financeiro
 
-## 📌 **Sobre Mim**
+**Governança e Liderança**
+- Auditoria
+- Due Diligence
+- Estruturação de Processos
+- Cultura de Performance
 
+**Analytics & Data**
+- BI Executivo
+- Engenharia de Dados
+- Automação
+- Arquitetura de Informação
 
-Sou Matemático especializado em análise de comportamento através dos números.  
-Minha trajetória foi construída na interseção entre **`Finanças, Dados e Governanca`**, atuando na transformação de operações complexas em inteligência estratégica para tomada de decisão.
-
-- Tenho experiência prática em:
-
-  - identificação de padrões financeiros
-  - engenharia de dados
-  - BI executivo
-  - Planejamento e Análise Financeira | FP&A
-  - automação e integrações via API
-
-Estruturo pipelines, modelos e arquiteturas que sustentam decisões financeiras e estratégicas com foco em **confiabilidade, consistência e impacto no negócio.**  
-Atuei na análise e no storytelling de operações com volumes financeiros na casa dos 9 dígitos, garantindo precisão e visão executiva.
-
-- Desenvolvo soluções que unem:
-
-  - automação
-  - estatística
-  - arquitetura de dados
-  - visão de negócio
-  
-- Conectando áreas como:
-
-  - FP&A
-  - Controladoria
-  - Tesouraria
-  - Jurídico
-  - Operações
-  - Governança
-
-Evoluo minha base em estatística moderna com projetos de **`machine learning`** e certificações como Kaggle e IBM.  
-- > #### Minha abordagem é guiada por precisão matemática, clareza executiva e entrega orientada ao negócio.
-
-<br><br>
-
-## 🕰️ **Minha Evolução Profissional**
-
-```text
-2010 ───────── 2014 ────────── 2018 ───────────── 2023 ─────────────── 2026
- │               │               │                  │
- │ Fundamentos   │ Indicadores,  │ Governança,      │ Engenharia de Dados,
- │ Matemáticos   │ Auditoria &   │ Due Diligence &  │ Arquitetura, FP&A Tech,
- │ & Analíticos  │ Processos     │ Liderança        │ BI Executivo & ML
- │               │               │                  │
- │ Execução      │ BI Inicial,   │ BI Estratégico,  │ Pipelines, APIs, Fabric,
- │ Financeira    │ Performance   │ Estruturação de  │ Automação & Governança
- │ & Modelagem   │ Operacional   │ Processos        │ de Dados
- │               │               │                  │
- │ Base Quantit. │ Governança    │ Cultura de       │ Data‑Driven Strategy,
- │ & Estatística │ Operacional   │ Performance      │ Melhoria Contínua
-```
-
-<br><br>
-
-## 🎯 **Como Entrego Valor**
+**Pesquisa e Modelagem**
+- Econometria
+- Machine Learning
+- Séries Temporais
+- Macroeconomia Aplicada
 
 
-- **`Engenharia de Dados:`**  
-Pipelines de ingestão e transformação (Bronze → Silver → Gold), Fabric Lakehouse, ADLS, Parquet, versionamento, governança, qualidade de dados, orquestração e automação ponta a ponta.
 
-- **`Advanced Analytics:`**  
-Regressões, clusterização, modelos supervisionados, validação estatística e análise de comportamento orientada a padrões financeiros e operacionais.
+<br>
 
-- **`Modelagem Estatística & ML Aplicado:`**  
-Construção, experimentação e validação de modelos, análise de performance, interpretabilidade, seleção de variáveis e aplicação prática para decisões financeiras e de risco.
+## 🎓 Aprendizado Contínuo
 
-- **`BI & Analytics:`**  
-Power BI, DAX avançado, KPIs executivos, storytelling financeiro e modelos tabulares de alto desempenho.
+Acredito que desenvolvimento profissional é um processo permanente.
 
-- **`Finanças & FP&A:`**  
-Liquidez, projeções, fluxo de caixa, DRE, inadimplência, performance e modelagem financeira aplicada à estratégia.
+Minha formação recente inclui estudos em:
 
-- **`Crédito & Risco:`**  
-Análise de comportamento de carteira, capacidade de pagamento, indicadores de risco, governança e monitoramento contínuo.
+- **Machine Learning**: From Linear Models to Deep Learning  
+    MIT - Massachusetts Institute of Technology  
+    Extensão Universitária Internacional | 15 semanas | MIN ~ 180h
 
-- **`IA aplicada:`**  
-Uso de Copilot e automações inteligentes para ampliar produtividade, qualidade analítica e velocidade de entrega.
+- **Econometrics**: Methods and Applications  
+    Erasmus Universiteit Rotterdam  
+    Certificação em Econometria Aplicada | 8 semanas | MIN ~80h
 
-<br><br>
-
-## 🧰 **Stack Técnica Consolidada**
-
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![Statsmodels](https://img.shields.io/badge/Statsmodels-333333?logo=python&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?logo=plotly&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4c72b0?logo=chartdotjs&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white)
-![DAX](https://img.shields.io/badge/DAX-000000?logo=powerbi&logoColor=white)
-![Power Query](https://img.shields.io/badge/Power_Query-217346?logo=microsoft-excel&logoColor=white)  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?logo=microsoftsqlserver&logoColor=white)
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-000000?logo=microsoft&logoColor=white)
-![ADLS](https://img.shields.io/badge/Azure_Data_Lake-0078D4?logo=microsoftazure&logoColor=white)
-![Parquet](https://img.shields.io/badge/Parquet-50C878?logo=apache&logoColor=white)  
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![WSL2](https://img.shields.io/badge/WSL2-4D4D4D?logo=windows&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)  
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?logo=powerbi&logoColor=black)
-![Apache Superset](https://img.shields.io/badge/Apache%20Superset-2E5AAC?logo=apache%20superset&logoColor=white)  
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&logoColor=white)  
-![Lean Six Sigma](https://img.shields.io/badge/Lean_Six_Sigma-009639?logo=leanpub&logoColor=white)  
+- Practical **Time Series** Analysis  
+    SUNY - State University of New York  
+    Certificação em Séries temporais Aplicadas | 6 semanas | MIN ~60h
 
 
-- **`Linguagens & Processamento:`**  
-Python (Pandas, NumPy, PyArrow, FastAPI, SciPy, scikit‑learn, Statsmodels, Matplotlib, Seaborn), SQL avançado, DAX, M (Power Query), VBA.
+Tenho interesse especial em modelagem econômica, inferência estatística, previsão de séries temporais e construção de produtos analíticos orientados a decisão.
 
-- **`Bancos & Plataformas de Dados:`**  
-PostgreSQL, SQL Server, Microsoft Fabric (Lakehouse/Warehouse), ADLS Gen2, Parquet, modelagem relacional e tabular.
+<br>
 
-- **`Arquitetura & Engenharia de Dados:`**  
-Pipelines de ingestão e transformação (Bronze → Silver → Gold), versionamento, qualidade de dados, orquestração modular, integrações via APIs REST/JSON e automações financeiras.
+## 🚀 Em Desenvolvimento
 
-- **`Infraestrutura & DevOps:`**  
-Docker, WSL2, GitHub Actions (CI/CD), versionamento semântico e ambientes reprodutíveis.
+### 🌎 Inflation Analytics – Brasil
 
-- **`BI & Visualização:`**  
-Power BI, Superset Apache, modelagem tabular, DAX avançado, KPIs executivos e storytelling financeiro.
+> Macroeconomic Analytics • Inflation Intelligence • Data Engineering • Economic Modeling
 
-- **`Estatística & Modelagem Aplicada:`**  
-Regressões, clusterização, testes de hipótese, análise de comportamento, explainability (SHAP, PDP, Permutation Importance) e pipelines de modelagem.
+<br>
 
-- **`Metodologias & Governança:`**  
-Lean Six Sigma (Yellow Belt – FM2S), DMAIC, análise de causa raiz, padronização de processos e governança analítica.
+Projeto desenvolvido para construir uma plataforma analítica completa da inflação brasileira utilizando dados públicos do:
+
+- Banco Central do Brasil
+- IBGE / SIDRA
+
+O objetivo não é apenas reproduzir indicadores oficiais.  
+A proposta é criar uma camada analítica capaz de explicar:
+
+- Como a inflação se forma
+- Onde surgem as pressões inflacionárias
+- Como os choques se propagam pela economia
+- Como a política monetária impacta os preços
+- Como modelos estatísticos e machine learning podem contribuir para previsões econômicas
+
+_
+
+* **Principais competências demonstradas**
+
+    * ✅ Data Engineering  
+    * ✅ Analytics  
+    * ✅ Econometria  
+    * ✅ Machine Learning  
+    * ✅ Arquitetura de Dados  
+    * ✅ Engenharia de Software  
+    * ✅ Macroeconomia Aplicada  
+    * ✅ Data Visualization
+
+🔗 Projeto: https://github.com/IncomeView/inflation_bcb
+
+<br>
+
+## 💼 Como Costumo Contribuir
+
+Independentemente do cargo ou estrutura organizacional, gosto de atuar na construção de ambientes mais orientados por dados.
+
+Normalmente agrego valor através de:
+
+- Estruturação de indicadores
+- Automação de processos
+- Governança da informação
+- Integração entre áreas de negócio e tecnologia
+- Modelagem financeira e econômica
+- Desenvolvimento de produtos analíticos
+- Melhoria contínua de operações
+
+<br>
+
+* 🛠️ **Ferramentas e Tecnologias**  
+[![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=plastic&logo=python&logoColor=white)]()
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-336791?style=plastic&logo=postgresql&logoColor=white)]()
+[![SQL](https://img.shields.io/badge/SQL-Database-D71F00?style=plastic)]()
+[![Azure](https://img.shields.io/badge/Azure-MS_Fabric-000000?style=plastic)]()  
+[![Power BI](https://img.shields.io/badge/Power_BI-DAX-F2C811?style=plastic)]()
+[![Superset](https://img.shields.io/badge/Superset-Dashboards-20A6C9?logo=apache%20superset&style=plastic)]()
+[![Docker](https://img.shields.io/badge/Docker-WSL-2496ED?logo=docker&style=plastic)]()
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI%2FCD-2088FF?style=plastic&logo=githubactions&logoColor=white)]()  
+[![Lean Six Sigma](https://img.shields.io/badge/Lean-Six_Sigma-F7931E?logo=leanpub&style=plastic&logo=githubactions&logoColor=white)]()
+
+<br>
+
+## 🧠 Áreas de Interesse
+
+- Econometria
+- Séries Temporais
+- Analytics
+- Macroeconomia
+- Ciência de Dados
+- FP&A
+- Engenharia de Dados
+- Finanças Corporativas
+- Machine Learning Aplicado
+- Decision Science
+
+<br>
+
+## 🌱 Filosofia Profissional
+
+Busco combinar **rigor analítico** com **pragmatismo operacional**.
+
+Acredito que boas soluções surgem quando conseguimos unir:
+
+- Matemática
+- Tecnologia
+- Conhecimento de negócio
+- Comunicação clara
+
+Meu foco está menos em títulos e mais na geração consistente de valor para pessoas, operações e organizações.
 
 
-<br><br>
-
-## 🏢 Experiências
-
-### **Olimpo Participações — Analista de Dados Sênior / FP&A / Data Engineer**
-- Grupo Empresarial (40+ CNPJs)
-  - Dossiê completo: https://github.com/MmsFaria/dossieOlimpoParticipacoes
-
-### **HABIX Negócios Imobiliários — Gerente Operacional** 
-- Auditoria de dados Financeiros | Due Diligence Jurídica | Gestão de Recebíveis | Recuperação Extrajudicial
-  - Dossiê completo: https://github.com/MmsFaria/dossieHabixNegociosImobiliarios
- 
-
-<br><br>
-
-## 📂 Projetos em Destaque
-
-- ### **parquetData — Pipeline de Dados Moderno**
-  - Pipeline completo (WSL → ADLS → Fabric) com ingestão, transformação e publicação em Parquet, PostgreSQL e Fabric.  
-    - Repositório: https://github.com/IncomeView/parquetData
-
-- ### **siengeAPI — Automação e Integrações com o Sienge**
-  - Arquitetura modular para automação financeira e operacional via APIs do Sienge.  
-    - Repositório: https://github.com/IncomeView/siengeAPI
-
-- ### **Dashboards Executivos em Power BI**
-  - Modelos analíticos para FP&A, vendas, inadimplência e governança.  
-    - (Em construção)
-
-<br><br>
-
-## 🎓 **Learning**
-
-- **Learning Journey:** https://github.com/MmsFaria/LearningJourney 
-
-<!--
-- ### **Statistics for Data Science with Python — IBM**
-  - Statistics for Data Science with Python.
-    - Repositórios: https://github.com/IncomeView/IBM_statistics
-
-- ### **Machine Learning Explainability — Kaggle**
-  - Hands‑on course on explainable machine learning techniques and model interpretability.
-    -  Repositórios: https://github.com/IncomeView/kaggle_machineLearningExplainability
-
-- ### **Intermediate Machine Learning — Kaggle**
-  - Practical Kaggle course covering intermediate machine learning techniques, including data preprocessing, pipelines, cross‑validation, model improvement, and XGBoost.
-    -  Repositórios: https://github.com/IncomeView/kaggle_intermediateMachineLearning
-
-- ### **Data Cleaning com Python — Kaggle**
-  - Projeto completo de limpeza, padronização e preparação de dados, baseado no curso Data Cleaning do Kaggle Learn.
-    -  Repositórios: https://github.com/IncomeView/kaggle_dataCleaning
-
-- ### **Lean Six Sigma – Yellow Belt (FM2S)**
-  - Certificação Yellow Belt com 24h de carga horária, cobrindo:
-    - fundamentos de melhoria contínua
-    - variabilidade
-    - análise de causa raiz
-    - aplicação prática do ciclo DMAIC.
--->
-
-<br><br>
 
