@@ -1,4 +1,4 @@
-# 👋 Moacir M. F.
+# 👋 Moacir F.
 
 ### Mathematics • Finance • Data • Econometrics • Decision Intelligence
 
