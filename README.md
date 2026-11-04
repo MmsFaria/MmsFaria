@@ -1,4 +1,4 @@
-# 👋 Moacir M. Faria
+# 👋 Moacir M. F.
 
 ### Mathematics • Finance • Data • Econometrics • Decision Intelligence
 
