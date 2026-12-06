@@ -28,38 +28,14 @@ Ao longo da carreira aprendi que resultados sustentáveis não dependem apenas d
 <br>
 
 
-## 🕰️ Minha Jornada
-
 Minha carreira foi construída por camadas.
 
-**Fundação Quantitativa**
-- Matemática
-- Estatística
-- Modelagem Analítica
-
-**Operações e Finanças**
-- Processos
-- Indicadores
-- Performance
-- Planejamento Financeiro
-
-**Governança e Liderança**
-- Auditoria
-- Due Diligence
-- Estruturação de Processos
-- Cultura de Performance
-
-**Analytics & Data**
-- BI Executivo
-- Engenharia de Dados
-- Automação
-- Arquitetura de Informação
-
-**Pesquisa e Modelagem**
-- Econometria
-- Machine Learning
-- Séries Temporais
-- Macroeconomia Aplicada
+|Fundação Quantitativa|Operações e Finanças|Governança e Liderança|Analytics & Data|Pesquisa e Modelagem|
+|-|-|-|-|-|
+|Matemática|Processos|Auditoria|BI Executivo|Econometria|
+|Estatística|Indicadores|Due Diligence|Engenharia de Dados|Machine Learning|
+|Modelagem Analítica|Performance|Estruturação de Processos|Automação|Séries Temporais|
+||Planejamento Financeiro|Cultura de Performance|Arquitetura de Informação|Macroeconomia Aplicada|
 
 
 
